@@ -1,0 +1,16 @@
+{
+ "pictures": {
+  "baaaar": "1aad080c8721b39d441823328b526c1feac893ee",
+  "bloom": "8a5f3158baf02e485f52dcd81921440110827efd",
+  "bounce": "90dab963b6f468fef3f0e14ca61c3819b13dd7f3",
+  "gidro": "7f131d88af344ebf2e09b717297ecf27b011fb7e",
+  "mizan": "04354b5dc874a708e4fc45223405e908678e80ee"
+ },
+ "versions": {
+  "baaaar": "0.1.0",
+  "cove": "0.5.4",
+  "emba": "0.1.0",
+  "lexika": "1.3.4",
+  "mizan": "1.5.7"
+ }
+}
