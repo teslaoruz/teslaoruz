@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none">
+  <!-- Flashcard glyph only, transparent background. Cards get a teal outline so
+       the white fill stays visible on light AND dark browser tabs. Matches
+       widgets/lexika_logo.dart (_LxPainter). -->
+  <rect x="24" y="30" width="52" height="38" rx="9" fill="#ffffff" fill-opacity="0.55"
+        stroke="#12B8A6" stroke-opacity="0.45" stroke-width="2.5"
+        transform="rotate(-9 50 49)"/>
+  <rect x="24" y="34" width="52" height="38" rx="9" fill="#ffffff"
+        stroke="#12B8A6" stroke-width="3"/>
+  <path d="M40 43 V62 H52" fill="none" stroke="#12B8A6" stroke-width="8"
+        stroke-linecap="round" stroke-linejoin="round"/>
+  <g stroke="#FF4B5A" stroke-width="7.5" stroke-linecap="round">
+    <line x1="55" y1="49" x2="65" y2="62"/>
+    <line x1="65" y1="49" x2="55" y2="62"/>
+  </g>
+</svg>
