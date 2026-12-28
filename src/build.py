@@ -89,7 +89,9 @@ def logo(k):
 
 
 def tile(k, w, h, inside, x, y, phone=False):
-    name, line, runs, bg, ink, _ = TILES[k]
+    name, line, runs, bg, ink, link = TILES[k]
+    if phone and not link:
+        line += "<br>Not released yet"
     small = w < 274 or k == "flood" and not phone
     size, top, left = (25, 10, 16) if small else (33, 16, 18 if logo(k) else 22)
     head = f'<div style="position:absolute;left:{left}px;top:{top}px;display:flex;gap:10px;align-items:center;white-space:nowrap">{logo(k)}<b style="font-size:{size}px;line-height:{30 if small else 40}px;font-weight:800;letter-spacing:-.03em">{name}</b></div>'
