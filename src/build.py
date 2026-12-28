@@ -24,7 +24,7 @@ SHADOW = "box-shadow:0 12px 26px -8px rgba(0,0,0,.5)"
 
 # id: name, what it does, what it runs on, background, text colour, link
 TILES = {
-    "baaaar": ("baaaar", "A desktop bar you can change completely", "niri, Hyprland and KDE Plasma. Not released yet", "#ffc933", "#2b2540", ""),
+    "baaaar": ("baaaar", "A desktop bar you can change completely", "Windows and Linux. Not released yet", "#ffc933", "#2b2540", GH + "baaaar"),
     "bloom": ("Bloom", "Claude Code's limits in your desktop bar", "", "#c3b5f5", "#1d1930", GH + "bloom-bar"),
     "lexika": ("Lexika", "Learn English from Russian, Kazakh or Persian", "", "#12b8a6", "#04211d", GH + "lexika-releases/releases/latest"),
     "cove": ("Cove", "Opens any project with a coding agent", "Rust and Slint, for Linux, Windows and macOS", "#7aa2ff", "#11131a", GH + "cove"),
@@ -89,8 +89,8 @@ def logo(k):
 
 
 def tile(k, w, h, inside, x, y, phone=False):
-    name, line, runs, bg, ink, link = TILES[k]
-    if phone and not link:
+    name, line, runs, bg, ink, _ = TILES[k]
+    if phone and "Not released yet" in runs:
         line += "<br>Not released yet"
     small = w < 274 or k == "flood" and not phone
     size, top, left = (25, 10, 16) if small else (33, 16, 18 if logo(k) else 22)
